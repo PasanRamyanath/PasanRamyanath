@@ -12,7 +12,7 @@
 - 🔭 Currently working on **[Infant Guardian](https://github.com/PasanRamyanath/Infant-Guardian)**
 - 🌱 Exploring **Deep Learning, Azure Cloud, Spiking Neural Networks, Software Architecture**
 - 🤝 Currently researching about **Spiking Neural Networks research**
-- 🌐 Portfolio → **https://pasanramyanath.dev**
+- 🌐 Portfolio → **https://pasanramyanath.me**
 - 📫 Email → **pjramyanath@gmail.com**
 
 ---
